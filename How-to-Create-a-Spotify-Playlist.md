@@ -29,7 +29,7 @@ Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (fo
 Tip: You can also drag and drop tracks into a playlist.
 
 ### Edit a playlist
-![Reference picture]()
+![Reference picture)
 * Right-click what you want to remove, or click 3 horizontal dots next to it
 * Select Remove from this Playlist
 
