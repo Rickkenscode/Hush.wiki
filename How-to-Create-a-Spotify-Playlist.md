@@ -10,4 +10,31 @@ This document details a step-by-step process on how you can create a playlist on
 * A collection of songs to include in the playlist
 
 ## How to Create a Spotify Playlist on Your PC
-1. Go to Spotify
+### Making a Playlist 
+* Go to Spotify and go to library 
+* Select "+" and then choose "create a new playlist"
+* Edit playlist's name & desscription 
+* Click "save"
+***
+
+Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (for Windows).
+
+### Add to a playlist
+* Right-click the song you want to add, or click 3 horizontal dots next to it
+* Click Add to Playlist
+* Select a playlist
+***
+Tip: You can also drag and drop tracks into a playlist.
+
+### Edit a playlist
+* To remove a song:
+* Right-click what you want to remove, or click 3 horizontal dots next to it
+* Select Remove from this Playlist
+
+***
+
+Tip: To reorder songs, simply drag and drop them to the position you want
+
+### Delete a playlist
+* Right-click the playlist or click 3 horizontal dots inside the playlist.
+* Click Delete
