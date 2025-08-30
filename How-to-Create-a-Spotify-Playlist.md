@@ -29,9 +29,11 @@ Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (fo
 Tip: You can also drag and drop tracks into a playlist.
 
 ### Edit a playlist
-![Reference picture)
+![Reference picture](https://github.com/Rickkenscode/Hush/wiki/How-to-Create-a-Spotify-Playlist/_edit#add-to-a-playlist)
 * Right-click what you want to remove, or click 3 horizontal dots next to it
 * Select Remove from this Playlist
+
+[Check picture for reference](https://github.com/Rickkenscode/Hush/wiki/How-to-Create-a-Spotify-Playlist/_edit#add-to-a-playlist)
 
 ***
 
