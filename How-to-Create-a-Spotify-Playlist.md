@@ -11,12 +11,11 @@ This document details a step-by-step process on how you can create a playlist on
 
 ## How to Create a Spotify Playlist on Your PC
 ### Making a Playlist 
-* Go to Spotify and go to library 
+* Go to Spotify and go to the library 
 * Select "+" and then choose "create a new playlist"
-* Edit playlist's name & desscription 
+* Edit playlist's name & description 
 * Click "save"
 ***
-
 Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (for Windows).
 
 ### Add to a playlist
