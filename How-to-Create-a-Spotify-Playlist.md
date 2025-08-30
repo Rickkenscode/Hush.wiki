@@ -29,8 +29,7 @@ Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (fo
 Tip: You can also drag and drop tracks into a playlist.
 
 ### Edit a playlist
-<a href = "https://github.com/Rickkenscode/Hush/blob/main/3.png" >
-* To remove a song:
+![Reference picture]()
 * Right-click what you want to remove, or click 3 horizontal dots next to it
 * Select Remove from this Playlist
 
@@ -39,6 +38,6 @@ Tip: You can also drag and drop tracks into a playlist.
 Tip: To reorder songs, simply drag and drop them to the position you want
 
 ### Delete a playlist
-![Spotify4]()
+![Spotify4](https://github.com/Rickkenscode/Hush/blob/main/4.png)
 * Right-click the playlist or click 3 horizontal dots inside the playlist.
 * Click Delete
