@@ -15,7 +15,7 @@ This document details a step-by-step process on how you can create a playlist on
 * Select "+" and then choose "create a new playlist"
 ![Spotify1](https://github.com/Rickkenscode/Hush/blob/main/How%20to%20Create%20Spotify%20Playlist%20%5Bdocumentation%5D.png)
 * Edit playlist's name & description 
-![]()
+![Spotify2](https://github.com/Rickkenscode/Hush/blob/main/2.png)
 * Click "save"
 ***
 Tip: You can also use your keyboard’s shortcuts. Cmd-N (for Mac) or Ctrl-N (for Windows).
