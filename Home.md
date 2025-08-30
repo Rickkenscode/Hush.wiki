@@ -1,8 +1,6 @@
 # Heading 1
 ## Heading 2
 > Table for burst
-| col1 | col2| col3 |
---- | --- | ---
 ### Heading 3
 Welcome to the Hush wiki!
 | **Information type** | **Description** |
