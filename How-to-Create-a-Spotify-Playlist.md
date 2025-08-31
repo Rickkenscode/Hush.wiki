@@ -1,10 +1,9 @@
-# How to Create a Spotify Playlist on Your PC 
-# Table of Contents
+# How to Create a Spotify Playlist on Your PC
 ## What is a Spotify Playlist?
 A Spotify Playlist collection of songs curated by an individual, which can be made private or shared publicly. It's a great way to discover new songs.
 ## Summary
 This document details a step-by-step process on how you can create a playlist on Spotify
-## prerequisite
+## Prerequisite
 * A Spotify app on your PC
 * A premium or free Spotify account 
 * A collection of songs to include in the playlist
@@ -43,3 +42,5 @@ Tip: To reorder songs, simply drag and drop them to the position you want
 ![Spotify4](https://github.com/Rickkenscode/Hush/blob/main/4.png)
 * Right-click the playlist or click 3 horizontal dots inside the playlist.
 * Click Delete
+
+
